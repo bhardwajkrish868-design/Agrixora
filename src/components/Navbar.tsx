@@ -36,8 +36,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onMenuToggle }) => {
     navigateBack,
     canGoBack,
     mandiPrices,
-    logoutUser,
-    openGateway
+    logoutUser
   } = useAgri();
 
   const [isNotifOpen, setIsNotifOpen] = useState(false);
@@ -101,17 +100,6 @@ export const Navbar: React.FC<NavbarProps> = ({ onMenuToggle }) => {
                   <span className="inline font-bold">{language === 'hi' ? 'वापस' : 'Back'}</span>
                 </button>
               )}
-
-              {/* Return to Main Welcome Gateway */}
-              <button
-                type="button"
-                onClick={openGateway}
-                className="flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 hover:border-emerald-300 border border-emerald-200/90 text-emerald-800 text-xs font-bold transition-all shadow-xs group cursor-pointer"
-                title="Return to Main Welcome Gateway / मुख्य गेटवे पर जाएं"
-              >
-                <span className="text-sm">🏠</span>
-                <span className="hidden sm:inline font-bold">{language === 'hi' ? 'गेटवे' : 'Gateway'}</span>
-              </button>
 
               <button
                 type="button"
@@ -305,7 +293,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onMenuToggle }) => {
                           className="w-full px-4 py-2 text-left text-xs font-semibold text-rose-600 hover:bg-rose-50 flex items-center gap-2 cursor-pointer"
                         >
                           <LogOut className="w-3.5 h-3.5" />
-                          <span>Logout / Exit to Gateway</span>
+                          <span>Logout</span>
                         </button>
                       </div>
                     </>
